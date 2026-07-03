@@ -1,0 +1,21 @@
+movie_id,title,genres,overview,director,cast,keywords
+1,The Matrix,Action|Sci-Fi,A hacker discovers the nature of reality and fights an oppressive system,The Wachowskis,Keanu Reeves|Laurence Fishburne|Carrie-Anne Moss,virtual reality|dystopia
+2,Inception,Action|Adventure|Sci-Fi,A thief enters dreams to steal secrets while planting an idea,Christopher Nolan,Leonardo DiCaprio|Joseph Gordon-Levitt|Elliot Page,dream|subconscious
+3,The Shawshank Redemption,Drama|Crime,Two imprisoned men bond over years and find redemption,Frank Darabont,Tim Robbins|Morgan Freeman|Bob Gunton,prison|hope
+4,The Godfather,Crime|Drama,The aging patriarch of a crime family transfers control to his son,Francis Ford Coppola,Marlon Brando|Al Pacino|James Caan,mafia|family
+5,The Dark Knight,Action|Crime|Drama,The caped crusader faces a psychopathic criminal mastermind,Christopher Nolan,Christian Bale|Heath Ledger|Aaron Eckhart,vigilante|joker
+6,Interstellar,Adventure|Drama|Sci-Fi,A team travels through a wormhole to save humanity,Christopher Nolan,Matthew McConaughey|Anne Hathaway|Jessica Chastain,space travel|time dilation
+7,Jurassic Park,Adventure|Sci-Fi,A theme park with cloned dinosaurs breaks containment,Steven Spielberg,Sam Neill|Laura Dern|Jeff Goldblum,dinosaur|island
+8,Avatar,Action|Adventure|Fantasy,A marine is torn between orders and local natives on an alien world,James Cameron,Sam Worthington|Zoe Saldana|Sigourney Weaver,alien planet|ecosystem
+9,Titanic,Drama|Romance,A young couple falls in love aboard a doomed ocean liner,James Cameron,Leonardo DiCaprio|Kate Winslet|Billy Zane,love|shipwreck
+10,Pulp Fiction,Crime|Drama,The lives of criminals intertwine in a series of stories,Quentin Tarantino,John Travolta|Uma Thurman|Samuel L. Jackson,nonlinear narrative|hitman
+11,Forrest Gump,Drama|Romance,Life of a kind man who witnesses and influences historic events,Robert Zemeckis,Tom Hanks|Robin Wright|Gary Sinise,friendship|vietnam
+12,Back to the Future,Adventure|Comedy|Sci-Fi,A teenager travels back in time in a plutonium-powered car,Robert Zemeckis,Michael J. Fox|Christopher Lloyd|Lea Thompson,time travel|1950s
+13,Gladiator,Action|Adventure|Drama,A betrayed general seeks vengeance in the Roman arena,Ridley Scott,Russell Crowe|Joaquin Phoenix|Connie Nielsen,revenge|empire
+14,The Lord of the Rings: The Fellowship of the Ring,Adventure|Fantasy,A hobbit begins a quest to destroy a powerful ring,Peter Jackson,Elijah Wood|Ian McKellen|Orlando Bloom,quest|magic
+15,The Lion King,Animation|Drama|Family,A young lion prince comes to terms with destiny and responsibility,Roger Allers|Rob Minkoff,Matthew Broderick|Jeremy Irons|James Earl Jones,coming of age|africa
+16,Star Wars: Episode IV - A New Hope,Adventure|Sci-Fi,A farm boy joins a rebel alliance to save the galaxy,George Lucas,Mark Hamill|Harrison Ford|Carrie Fisher,space opera|rebellion
+17,The Silence of the Lambs,Crime|Drama|Thriller,A young agent seeks help from a cannibal to catch a serial killer,Jonathan Demme,Jodie Foster|Anthony Hopkins|Scott Glenn,serial killer|psychology
+18,Saving Private Ryan,Drama|War,The story of soldiers searching for a paratrooper behind enemy lines,Steven Spielberg,Tom Hanks|Matt Damon|Tom Sizemore,world war ii|rescue
+19,The Prestige,Drama|Mystery|Sci-Fi,Two magicians engage in a dangerous rivalry,Christopher Nolan,Hugh Jackman|Christian Bale|Michael Caine,magic|illusion
+20,Blade Runner,Action|Sci-Fi,A detective hunts humanoid replicants in a dystopian future,Ridley Scott,Harrison Ford|Rutger Hauer|Sean Young,android|identity
